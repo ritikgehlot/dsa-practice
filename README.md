@@ -235,6 +235,7 @@
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/ritikgehlot/dsa-practice/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1681-minimum-incompatibility](https://github.com/ritikgehlot/dsa-practice/tree/master/1681-minimum-incompatibility) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/ritikgehlot/dsa-practice/tree/master/1727-largest-submatrix-with-rearrangements) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/ritikgehlot/dsa-practice/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
@@ -570,6 +571,7 @@
 | [1641-count-sorted-vowel-strings](https://github.com/ritikgehlot/dsa-practice/tree/master/1641-count-sorted-vowel-strings) |
 | [1643-kth-smallest-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1643-kth-smallest-instructions) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1799-maximize-score-after-n-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/1799-maximize-score-after-n-operations) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
@@ -1241,6 +1243,7 @@
 | [1668-maximum-repeating-substring](https://github.com/ritikgehlot/dsa-practice/tree/master/1668-maximum-repeating-substring) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1681-minimum-incompatibility](https://github.com/ritikgehlot/dsa-practice/tree/master/1681-minimum-incompatibility) |
+| [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [1755-closest-subsequence-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/1755-closest-subsequence-sum) |
 | [1774-closest-dessert-cost](https://github.com/ritikgehlot/dsa-practice/tree/master/1774-closest-dessert-cost) |
@@ -2046,6 +2049,7 @@
 | [1510-stone-game-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/ritikgehlot/dsa-practice/tree/master/1563-stone-game-v) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
 ## Data Stream
@@ -2143,6 +2147,7 @@
 | [1140-stone-game-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 ## Zero-Sum Game
 |  |
@@ -2152,6 +2157,7 @@
 | [1140-stone-game-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
+| [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 ## Nim Game
 |  |
