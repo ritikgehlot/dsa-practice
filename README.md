@@ -586,6 +586,7 @@
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1998-gcd-sort-of-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1998-gcd-sort-of-an-array) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/ritikgehlot/dsa-practice/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2338-count-the-number-of-ideal-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2338-count-the-number-of-ideal-arrays) |
 | [2409-count-days-spent-together](https://github.com/ritikgehlot/dsa-practice/tree/master/2409-count-days-spent-together) |
@@ -844,6 +845,7 @@
 | [1977-number-of-ways-to-separate-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1977-number-of-ways-to-separate-numbers) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/ritikgehlot/dsa-practice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/ritikgehlot/dsa-practice/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/ritikgehlot/dsa-practice/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ritikgehlot/dsa-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ritikgehlot/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -1524,6 +1526,7 @@
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/ritikgehlot/dsa-practice/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2007-find-original-array-from-doubled-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2007-find-original-array-from-doubled-array) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/ritikgehlot/dsa-practice/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/ritikgehlot/dsa-practice/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ritikgehlot/dsa-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2126-destroying-asteroids](https://github.com/ritikgehlot/dsa-practice/tree/master/2126-destroying-asteroids) |
@@ -2080,6 +2083,7 @@
 | [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
+| [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/ritikgehlot/dsa-practice/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ritikgehlot/dsa-practice/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3227-vowels-game-in-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/3227-vowels-game-in-a-string) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/ritikgehlot/dsa-practice/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
