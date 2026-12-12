@@ -237,6 +237,7 @@
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/ritikgehlot/dsa-practice/tree/master/1727-largest-submatrix-with-rearrangements) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/ritikgehlot/dsa-practice/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ritikgehlot/dsa-practice/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -572,6 +573,7 @@
 | [1643-kth-smallest-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1643-kth-smallest-instructions) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1799-maximize-score-after-n-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/1799-maximize-score-after-n-operations) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
@@ -1021,6 +1023,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ritikgehlot/dsa-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1494-parallel-courses-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1494-parallel-courses-ii) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/2065-maximum-path-quality-of-a-graph) |
@@ -1244,6 +1247,7 @@
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1681-minimum-incompatibility](https://github.com/ritikgehlot/dsa-practice/tree/master/1681-minimum-incompatibility) |
 | [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1751-maximum-number-of-events-that-can-be-attended-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1751-maximum-number-of-events-that-can-be-attended-ii) |
 | [1755-closest-subsequence-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/1755-closest-subsequence-sum) |
 | [1774-closest-dessert-cost](https://github.com/ritikgehlot/dsa-practice/tree/master/1774-closest-dessert-cost) |
@@ -1797,6 +1801,7 @@
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/ritikgehlot/dsa-practice/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1595-minimum-cost-to-connect-two-groups-of-points](https://github.com/ritikgehlot/dsa-practice/tree/master/1595-minimum-cost-to-connect-two-groups-of-points) |
 | [1727-largest-submatrix-with-rearrangements](https://github.com/ritikgehlot/dsa-practice/tree/master/1727-largest-submatrix-with-rearrangements) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/ritikgehlot/dsa-practice/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ritikgehlot/dsa-practice/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
@@ -1978,6 +1983,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ritikgehlot/dsa-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1659-maximize-grid-happiness](https://github.com/ritikgehlot/dsa-practice/tree/master/1659-maximize-grid-happiness) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1815-maximum-number-of-groups-getting-fresh-donuts](https://github.com/ritikgehlot/dsa-practice/tree/master/1815-maximum-number-of-groups-getting-fresh-donuts) |
 | [2318-number-of-distinct-roll-sequences](https://github.com/ritikgehlot/dsa-practice/tree/master/2318-number-of-distinct-roll-sequences) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
@@ -2050,6 +2056,7 @@
 | [1563-stone-game-v](https://github.com/ritikgehlot/dsa-practice/tree/master/1563-stone-game-v) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
 ## Data Stream
@@ -2148,6 +2155,7 @@
 | [1510-stone-game-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 ## Zero-Sum Game
 |  |
@@ -2158,6 +2166,7 @@
 | [1510-stone-game-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 ## Nim Game
 |  |
@@ -2180,6 +2189,7 @@
 | [0802-find-eventual-safe-states](https://github.com/ritikgehlot/dsa-practice/tree/master/0802-find-eventual-safe-states) |
 | [0913-cat-and-mouse](https://github.com/ritikgehlot/dsa-practice/tree/master/0913-cat-and-mouse) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ritikgehlot/dsa-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
