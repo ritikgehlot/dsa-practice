@@ -360,6 +360,7 @@
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Hash Table
 |  |
 | ------- |
@@ -740,6 +741,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## String
 |  |
 | ------- |
@@ -1452,6 +1454,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/ritikgehlot/dsa-practice/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Enumeration
 |  |
 | ------- |
@@ -1564,6 +1567,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ritikgehlot/dsa-practice/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Trie
 |  |
 | ------- |
@@ -1713,6 +1717,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## String Matching
 |  |
 | ------- |
@@ -2001,6 +2006,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -2167,6 +2173,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
+| [4099-minimum-operations-to-sort-with-locked-indices](https://github.com/ritikgehlot/dsa-practice/tree/master/4099-minimum-operations-to-sort-with-locked-indices) |
 ## Sweep Line
 |  |
 | ------- |
