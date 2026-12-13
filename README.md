@@ -358,6 +358,7 @@
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ritikgehlot/dsa-practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -736,6 +737,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## String
 |  |
 | ------- |
@@ -1707,6 +1709,7 @@
 | [1649-create-sorted-array-through-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1649-create-sorted-array-through-instructions) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## String Matching
 |  |
 | ------- |
@@ -1923,6 +1926,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3903-smallest-stable-index-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3904-smallest-stable-index-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Concurrency
 |  |
 | ------- |
@@ -1991,6 +1995,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -2155,6 +2160,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Sweep Line
 |  |
 | ------- |
