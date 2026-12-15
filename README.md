@@ -1495,6 +1495,7 @@
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2151-maximum-good-people-based-on-statements](https://github.com/ritikgehlot/dsa-practice/tree/master/2151-maximum-good-people-based-on-statements) |
+| [2749-minimum-operations-to-make-the-integer-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/2749-minimum-operations-to-make-the-integer-zero) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1806,6 +1807,7 @@
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/ritikgehlot/dsa-practice/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
+| [2749-minimum-operations-to-make-the-integer-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/2749-minimum-operations-to-make-the-integer-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -2419,6 +2421,7 @@
 | [2568-minimum-impossible-or](https://github.com/ritikgehlot/dsa-practice/tree/master/2568-minimum-impossible-or) |
 | [2731-movement-of-robots](https://github.com/ritikgehlot/dsa-practice/tree/master/2731-movement-of-robots) |
 | [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
+| [2749-minimum-operations-to-make-the-integer-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/2749-minimum-operations-to-make-the-integer-zero) |
 | [3227-vowels-game-in-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/3227-vowels-game-in-a-string) |
 | [3828-final-element-after-subarray-deletions](https://github.com/ritikgehlot/dsa-practice/tree/master/3828-final-element-after-subarray-deletions) |
 ## Probability and Statistics
