@@ -612,6 +612,7 @@
 | [2409-count-days-spent-together](https://github.com/ritikgehlot/dsa-practice/tree/master/2409-count-days-spent-together) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
+| [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ritikgehlot/dsa-practice/tree/master/3222-find-the-winning-player-in-coin-game) |
@@ -1332,6 +1333,7 @@
 | [2581-count-number-of-possible-root-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/2581-count-number-of-possible-root-nodes) |
 | [2585-number-of-ways-to-earn-points](https://github.com/ritikgehlot/dsa-practice/tree/master/2585-number-of-ways-to-earn-points) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
+| [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ritikgehlot/dsa-practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritikgehlot/dsa-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritikgehlot/dsa-practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -1575,6 +1577,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/ritikgehlot/dsa-practice/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2573-find-the-string-with-lcp](https://github.com/ritikgehlot/dsa-practice/tree/master/2573-find-the-string-with-lcp) |
+| [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -2415,6 +2418,7 @@
 | [1227-airplane-seat-assignment-probability](https://github.com/ritikgehlot/dsa-practice/tree/master/1227-airplane-seat-assignment-probability) |
 | [2568-minimum-impossible-or](https://github.com/ritikgehlot/dsa-practice/tree/master/2568-minimum-impossible-or) |
 | [2731-movement-of-robots](https://github.com/ritikgehlot/dsa-practice/tree/master/2731-movement-of-robots) |
+| [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
 | [3227-vowels-game-in-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/3227-vowels-game-in-a-string) |
 | [3828-final-element-after-subarray-deletions](https://github.com/ritikgehlot/dsa-practice/tree/master/3828-final-element-after-subarray-deletions) |
 ## Probability and Statistics
