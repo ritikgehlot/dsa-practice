@@ -272,6 +272,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ritikgehlot/dsa-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/ritikgehlot/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2126-destroying-asteroids](https://github.com/ritikgehlot/dsa-practice/tree/master/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/ritikgehlot/dsa-practice/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2151-maximum-good-people-based-on-statements](https://github.com/ritikgehlot/dsa-practice/tree/master/2151-maximum-good-people-based-on-statements) |
@@ -1725,6 +1726,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ritikgehlot/dsa-practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ritikgehlot/dsa-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/ritikgehlot/dsa-practice/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [2104-sum-of-subarray-ranges](https://github.com/ritikgehlot/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ritikgehlot/dsa-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
@@ -1928,6 +1930,7 @@
 | [0975-odd-even-jump](https://github.com/ritikgehlot/dsa-practice/tree/master/0975-odd-even-jump) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/ritikgehlot/dsa-practice/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1504-count-submatrices-with-all-ones](https://github.com/ritikgehlot/dsa-practice/tree/master/1504-count-submatrices-with-all-ones) |
+| [2104-sum-of-subarray-ranges](https://github.com/ritikgehlot/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Combinatorics
 |  |
