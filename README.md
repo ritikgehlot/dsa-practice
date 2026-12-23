@@ -729,6 +729,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
 | [2250-count-number-of-rectangles-containing-each-point](https://github.com/ritikgehlot/dsa-practice/tree/master/2250-count-number-of-rectangles-containing-each-point) |
+| [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
@@ -2101,6 +2102,7 @@
 | [1649-create-sorted-array-through-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1649-create-sorted-array-through-instructions) |
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ritikgehlot/dsa-practice/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -2166,6 +2168,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ritikgehlot/dsa-practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 ## Doubly-Linked List
 |  |
@@ -2282,6 +2285,7 @@
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/ritikgehlot/dsa-practice/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2250-count-number-of-rectangles-containing-each-point](https://github.com/ritikgehlot/dsa-practice/tree/master/2250-count-number-of-rectangles-containing-each-point) |
+| [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
