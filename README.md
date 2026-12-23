@@ -897,6 +897,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ritikgehlot/dsa-practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ritikgehlot/dsa-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ritikgehlot/dsa-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/ritikgehlot/dsa-practice/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ritikgehlot/dsa-practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2262-total-appeal-of-a-string) |
@@ -1161,6 +1162,7 @@
 | [1755-closest-subsequence-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/1755-closest-subsequence-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/ritikgehlot/dsa-practice/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritikgehlot/dsa-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ritikgehlot/dsa-practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -1606,6 +1608,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ritikgehlot/dsa-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2126-destroying-asteroids](https://github.com/ritikgehlot/dsa-practice/tree/master/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/ritikgehlot/dsa-practice/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/ritikgehlot/dsa-practice/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2560-house-robber-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/2560-house-robber-iv) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -2273,6 +2276,7 @@
 | [0327-count-of-range-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/0327-count-of-range-sum) |
 | [1649-create-sorted-array-through-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1649-create-sorted-array-through-instructions) |
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/ritikgehlot/dsa-practice/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
