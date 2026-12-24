@@ -1795,6 +1795,7 @@
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [1882-process-tasks-using-servers](https://github.com/ritikgehlot/dsa-practice/tree/master/1882-process-tasks-using-servers) |
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
+| [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -2193,6 +2194,7 @@
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
+| [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 ## Doubly-Linked List
@@ -2266,6 +2268,7 @@
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
+| [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 ## Ordered Set
 |  |
 | ------- |
@@ -2281,6 +2284,7 @@
 | [1649-create-sorted-array-through-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1649-create-sorted-array-through-instructions) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
+| [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ritikgehlot/dsa-practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
