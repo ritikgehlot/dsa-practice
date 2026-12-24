@@ -556,6 +556,7 @@
 | [0268-missing-number](https://github.com/ritikgehlot/dsa-practice/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/ritikgehlot/dsa-practice/tree/master/0273-integer-to-english-words) |
 | [0292-nim-game](https://github.com/ritikgehlot/dsa-practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ritikgehlot/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/ritikgehlot/dsa-practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/ritikgehlot/dsa-practice/tree/master/0342-power-of-four) |
 | [0365-water-and-jug-problem](https://github.com/ritikgehlot/dsa-practice/tree/master/0365-water-and-jug-problem) |
@@ -2504,6 +2505,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ritikgehlot/dsa-practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ritikgehlot/dsa-practice/tree/master/0319-bulb-switcher) |
 | [0810-chalkboard-xor-game](https://github.com/ritikgehlot/dsa-practice/tree/master/0810-chalkboard-xor-game) |
 | [1025-divisor-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1025-divisor-game) |
 | [1227-airplane-seat-assignment-probability](https://github.com/ritikgehlot/dsa-practice/tree/master/1227-airplane-seat-assignment-probability) |
