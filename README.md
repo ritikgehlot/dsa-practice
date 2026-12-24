@@ -1789,6 +1789,7 @@
 | [1686-stone-game-vi](https://github.com/ritikgehlot/dsa-practice/tree/master/1686-stone-game-vi) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/ritikgehlot/dsa-practice/tree/master/1738-find-kth-largest-xor-coordinate-value) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
+| [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [1882-process-tasks-using-servers](https://github.com/ritikgehlot/dsa-practice/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
@@ -2184,6 +2185,7 @@
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1656-design-an-ordered-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/1656-design-an-ordered-stream) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
+| [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 ## Doubly-Linked List
@@ -2254,6 +2256,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1656-design-an-ordered-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/1656-design-an-ordered-stream) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
+| [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 ## Ordered Set
 |  |
 | ------- |
@@ -2267,6 +2270,7 @@
 | [1418-display-table-of-food-orders-in-a-restaurant](https://github.com/ritikgehlot/dsa-practice/tree/master/1418-display-table-of-food-orders-in-a-restaurant) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ritikgehlot/dsa-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1649-create-sorted-array-through-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1649-create-sorted-array-through-instructions) |
+| [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ritikgehlot/dsa-practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
@@ -2470,6 +2474,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/ritikgehlot/dsa-practice/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
+| [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/ritikgehlot/dsa-practice/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2407-longest-increasing-subsequence-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -2701,6 +2706,7 @@
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/ritikgehlot/dsa-practice/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/0327-count-of-range-sum) |
+| [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 ## Li Chao Tree
 |  |
 | ------- |
