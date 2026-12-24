@@ -267,6 +267,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/ritikgehlot/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [1998-gcd-sort-of-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1998-gcd-sort-of-an-array) |
 | [2007-find-original-array-from-doubled-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2007-find-original-array-from-doubled-array) |
+| [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2056-number-of-valid-move-combinations-on-chessboard](https://github.com/ritikgehlot/dsa-practice/tree/master/2056-number-of-valid-move-combinations-on-chessboard) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/2065-maximum-path-quality-of-a-graph) |
@@ -466,6 +467,7 @@
 | [1948-delete-duplicate-folders-in-system](https://github.com/ritikgehlot/dsa-practice/tree/master/1948-delete-duplicate-folders-in-system) |
 | [1982-find-array-given-subset-sums](https://github.com/ritikgehlot/dsa-practice/tree/master/1982-find-array-given-subset-sums) |
 | [2007-find-original-array-from-doubled-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2007-find-original-array-from-doubled-array) |
+| [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2250-count-number-of-rectangles-containing-each-point](https://github.com/ritikgehlot/dsa-practice/tree/master/2250-count-number-of-rectangles-containing-each-point) |
@@ -1995,6 +1997,7 @@
 | [1655-distribute-repeating-integers](https://github.com/ritikgehlot/dsa-practice/tree/master/1655-distribute-repeating-integers) |
 | [1787-make-the-xor-of-all-segments-equal-to-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/1787-make-the-xor-of-all-segments-equal-to-zero) |
 | [1982-find-array-given-subset-sums](https://github.com/ritikgehlot/dsa-practice/tree/master/1982-find-array-given-subset-sums) |
+| [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2833-furthest-point-from-origin](https://github.com/ritikgehlot/dsa-practice/tree/master/2833-furthest-point-from-origin) |
@@ -2186,6 +2189,7 @@
 | [1656-design-an-ordered-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/1656-design-an-ordered-stream) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
+| [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 ## Doubly-Linked List
@@ -2257,6 +2261,7 @@
 | [1656-design-an-ordered-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/1656-design-an-ordered-stream) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
+| [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 ## Ordered Set
 |  |
 | ------- |
