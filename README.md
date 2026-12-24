@@ -476,6 +476,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ritikgehlot/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/2581-count-number-of-possible-root-nodes) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
@@ -2003,6 +2004,7 @@
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2833-furthest-point-from-origin](https://github.com/ritikgehlot/dsa-practice/tree/master/2833-furthest-point-from-origin) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -2197,6 +2199,7 @@
 | [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -2269,6 +2272,7 @@
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Ordered Set
 |  |
 | ------- |
@@ -2491,6 +2495,7 @@
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/ritikgehlot/dsa-practice/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2407-longest-increasing-subsequence-ii) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Brute-Force Search
 |  |
