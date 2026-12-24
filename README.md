@@ -469,6 +469,7 @@
 | [2007-find-original-array-from-doubled-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2007-find-original-array-from-doubled-array) |
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
+| [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2250-count-number-of-rectangles-containing-each-point](https://github.com/ritikgehlot/dsa-practice/tree/master/2250-count-number-of-rectangles-containing-each-point) |
 | [2262-total-appeal-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2262-total-appeal-of-a-string) |
@@ -1793,6 +1794,7 @@
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [1882-process-tasks-using-servers](https://github.com/ritikgehlot/dsa-practice/tree/master/1882-process-tasks-using-servers) |
+| [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -2190,6 +2192,7 @@
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
+| [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 ## Doubly-Linked List
@@ -2262,6 +2265,7 @@
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
+| [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 ## Ordered Set
 |  |
 | ------- |
@@ -2276,6 +2280,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ritikgehlot/dsa-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1649-create-sorted-array-through-instructions](https://github.com/ritikgehlot/dsa-practice/tree/master/1649-create-sorted-array-through-instructions) |
 | [1825-finding-mk-average](https://github.com/ritikgehlot/dsa-practice/tree/master/1825-finding-mk-average) |
+| [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2179-count-good-triplets-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ritikgehlot/dsa-practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
