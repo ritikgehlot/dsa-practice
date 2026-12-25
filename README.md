@@ -481,6 +481,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ritikgehlot/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
+| [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/2581-count-number-of-possible-root-nodes) |
@@ -647,6 +648,7 @@
 | [2338-count-the-number-of-ideal-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2338-count-the-number-of-ideal-arrays) |
 | [2400-number-of-ways-to-reach-a-position-after-exactly-k-steps](https://github.com/ritikgehlot/dsa-practice/tree/master/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps) |
 | [2409-count-days-spent-together](https://github.com/ritikgehlot/dsa-practice/tree/master/2409-count-days-spent-together) |
+| [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
@@ -937,6 +939,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ritikgehlot/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ritikgehlot/dsa-practice/tree/master/2409-count-days-spent-together) |
+| [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
 | [2573-find-the-string-with-lcp](https://github.com/ritikgehlot/dsa-practice/tree/master/2573-find-the-string-with-lcp) |
 | [2833-furthest-point-from-origin](https://github.com/ritikgehlot/dsa-practice/tree/master/2833-furthest-point-from-origin) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -2022,6 +2025,7 @@
 | [2221-find-triangular-sum-of-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2338-count-the-number-of-ideal-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2338-count-the-number-of-ideal-arrays) |
 | [2400-number-of-ways-to-reach-a-position-after-exactly-k-steps](https://github.com/ritikgehlot/dsa-practice/tree/master/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps) |
+| [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3251-find-the-count-of-monotonic-pairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3251-find-the-count-of-monotonic-pairs-ii) |
@@ -2045,6 +2049,7 @@
 | [2013-detect-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2013-detect-squares) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2048-next-greater-numerically-balanced-number) |
+| [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2833-furthest-point-from-origin](https://github.com/ritikgehlot/dsa-practice/tree/master/2833-furthest-point-from-origin) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -2634,6 +2639,7 @@
 | [1830-minimum-number-of-operations-to-make-string-sorted](https://github.com/ritikgehlot/dsa-practice/tree/master/1830-minimum-number-of-operations-to-make-string-sorted) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2338-count-the-number-of-ideal-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2338-count-the-number-of-ideal-arrays) |
+| [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
 ## Quicksort
 |  |
 | ------- |
