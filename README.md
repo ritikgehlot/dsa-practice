@@ -654,6 +654,7 @@
 | [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
 | [2928-distribute-candies-among-children-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2928-distribute-candies-among-children-i) |
 | [2929-distribute-candies-among-children-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2929-distribute-candies-among-children-ii) |
+| [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/ritikgehlot/dsa-practice/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/ritikgehlot/dsa-practice/tree/master/3222-find-the-winning-player-in-coin-game) |
@@ -1417,6 +1418,7 @@
 | [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ritikgehlot/dsa-practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritikgehlot/dsa-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/ritikgehlot/dsa-practice/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritikgehlot/dsa-practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3251-find-the-count-of-monotonic-pairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3251-find-the-count-of-monotonic-pairs-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ritikgehlot/dsa-practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -2033,6 +2035,7 @@
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2928-distribute-candies-among-children-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2928-distribute-candies-among-children-i) |
 | [2929-distribute-candies-among-children-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2929-distribute-candies-among-children-ii) |
+| [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/ritikgehlot/dsa-practice/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3251-find-the-count-of-monotonic-pairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3251-find-the-count-of-monotonic-pairs-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
