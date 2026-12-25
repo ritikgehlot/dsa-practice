@@ -259,6 +259,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ritikgehlot/dsa-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/ritikgehlot/dsa-practice/tree/master/1882-process-tasks-using-servers) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/ritikgehlot/dsa-practice/tree/master/1948-delete-duplicate-folders-in-system) |
 | [1955-count-number-of-special-subsequences](https://github.com/ritikgehlot/dsa-practice/tree/master/1955-count-number-of-special-subsequences) |
 | [1959-minimum-total-space-wasted-with-k-resizing-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/1959-minimum-total-space-wasted-with-k-resizing-operations) |
@@ -634,6 +635,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ritikgehlot/dsa-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/ritikgehlot/dsa-practice/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1927-sum-game](https://github.com/ritikgehlot/dsa-practice/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1998-gcd-sort-of-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1998-gcd-sort-of-an-array) |
@@ -1035,6 +1037,7 @@
 | [1306-jump-game-iii](https://github.com/ritikgehlot/dsa-practice/tree/master/1306-jump-game-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/1382-balance-a-binary-search-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1483-kth-ancestor-of-a-tree-node) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/ritikgehlot/dsa-practice/tree/master/1948-delete-duplicate-folders-in-system) |
 | [1992-find-all-groups-of-farmland](https://github.com/ritikgehlot/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/2097-valid-arrangement-of-pairs) |
@@ -1132,6 +1135,7 @@
 | [1494-parallel-courses-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1494-parallel-courses-ii) |
 | [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/ritikgehlot/dsa-practice/tree/master/2076-process-restricted-friend-requests) |
@@ -1371,6 +1375,7 @@
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/ritikgehlot/dsa-practice/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
 | [1871-jump-game-vii](https://github.com/ritikgehlot/dsa-practice/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/ritikgehlot/dsa-practice/tree/master/1872-stone-game-viii) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1955-count-number-of-special-subsequences](https://github.com/ritikgehlot/dsa-practice/tree/master/1955-count-number-of-special-subsequences) |
 | [1959-minimum-total-space-wasted-with-k-resizing-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/1959-minimum-total-space-wasted-with-k-resizing-operations) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -2003,6 +2008,7 @@
 | [1830-minimum-number-of-operations-to-make-string-sorted](https://github.com/ritikgehlot/dsa-practice/tree/master/1830-minimum-number-of-operations-to-make-string-sorted) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ritikgehlot/dsa-practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/ritikgehlot/dsa-practice/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2338-count-the-number-of-ideal-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2338-count-the-number-of-ideal-arrays) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -2113,6 +2119,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/1382-balance-a-binary-search-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ritikgehlot/dsa-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ritikgehlot/dsa-practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2581-count-number-of-possible-root-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/2581-count-number-of-possible-root-nodes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -2443,6 +2450,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ritikgehlot/dsa-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1728-cat-and-mouse-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/1728-cat-and-mouse-ii) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 ## Directed Acyclic Graph
@@ -2509,6 +2517,7 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0834-sum-of-distances-in-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/0834-sum-of-distances-in-tree) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 ## Queue
 |  |
 | ------- |
@@ -2611,6 +2620,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ritikgehlot/dsa-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1735-count-ways-to-make-array-with-product](https://github.com/ritikgehlot/dsa-practice/tree/master/1735-count-ways-to-make-array-with-product) |
 | [1830-minimum-number-of-operations-to-make-string-sorted](https://github.com/ritikgehlot/dsa-practice/tree/master/1830-minimum-number-of-operations-to-make-string-sorted) |
+| [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/ritikgehlot/dsa-practice/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
 | [2338-count-the-number-of-ideal-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2338-count-the-number-of-ideal-arrays) |
 ## Quicksort
 |  |
