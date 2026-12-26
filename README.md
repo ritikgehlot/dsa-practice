@@ -316,6 +316,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2784-check-if-array-is-good](https://github.com/ritikgehlot/dsa-practice/tree/master/2784-check-if-array-is-good) |
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -1824,6 +1825,7 @@
 | [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ritikgehlot/dsa-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
@@ -2045,6 +2047,7 @@
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Combinatorics
 |  |
