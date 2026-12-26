@@ -553,6 +553,7 @@
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ritikgehlot/dsa-practice/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
+| [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 ## Math
 |  |
 | ------- |
@@ -948,6 +949,7 @@
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ritikgehlot/dsa-practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2262-total-appeal-of-a-string) |
+| [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [2301-match-substring-after-replacement](https://github.com/ritikgehlot/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ritikgehlot/dsa-practice/tree/master/2409-count-days-spent-together) |
 | [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
@@ -1814,6 +1816,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/ritikgehlot/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
+| [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ritikgehlot/dsa-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
@@ -1955,6 +1958,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2295-replace-elements-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2295-replace-elements-in-an-array) |
+| [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/ritikgehlot/dsa-practice/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [2553-separate-the-digits-in-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/2553-separate-the-digits-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -2272,6 +2276,7 @@
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2286-booking-concert-tickets-in-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2286-booking-concert-tickets-in-groups) |
+| [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Doubly-Linked List
@@ -2279,6 +2284,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/ritikgehlot/dsa-practice/tree/master/0146-lru-cache) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
+| [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 ## Geometry
 |  |
 | ------- |
