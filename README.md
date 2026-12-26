@@ -321,6 +321,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ritikgehlot/dsa-practice/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritikgehlot/dsa-practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -782,6 +783,7 @@
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
 | [2560-house-robber-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/2560-house-robber-iv) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -1440,6 +1442,7 @@
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ritikgehlot/dsa-practice/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritikgehlot/dsa-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/ritikgehlot/dsa-practice/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritikgehlot/dsa-practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3251-find-the-count-of-monotonic-pairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3251-find-the-count-of-monotonic-pairs-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ritikgehlot/dsa-practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -1829,6 +1832,7 @@
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
 | [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ritikgehlot/dsa-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
@@ -2053,6 +2057,7 @@
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
 | [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Combinatorics
 |  |
@@ -2130,6 +2135,7 @@
 | [1977-number-of-ways-to-separate-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1977-number-of-ways-to-separate-numbers) |
 | [2256-minimum-average-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2256-minimum-average-difference) |
 | [2731-movement-of-robots](https://github.com/ritikgehlot/dsa-practice/tree/master/2731-movement-of-robots) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3251-find-the-count-of-monotonic-pairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3251-find-the-count-of-monotonic-pairs-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3364-minimum-positive-sum-subarray) |
@@ -2599,6 +2605,7 @@
 | [2327-number-of-people-aware-of-a-secret](https://github.com/ritikgehlot/dsa-practice/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Brute-Force Search
 |  |
@@ -2680,6 +2687,7 @@
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2407-longest-increasing-subsequence-ii) |
+| [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## K-D Tree
 |  |
