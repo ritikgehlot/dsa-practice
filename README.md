@@ -320,6 +320,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ritikgehlot/dsa-practice/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritikgehlot/dsa-practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -780,6 +781,7 @@
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/ritikgehlot/dsa-practice/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
 | [2560-house-robber-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/2560-house-robber-iv) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
@@ -1826,6 +1828,7 @@
 | [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
 | [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ritikgehlot/dsa-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
@@ -1863,6 +1866,7 @@
 | [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -2048,6 +2052,7 @@
 | [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [2865-beautiful-towers-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2865-beautiful-towers-i) |
 | [2866-beautiful-towers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2866-beautiful-towers-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Combinatorics
 |  |
@@ -2221,6 +2226,7 @@
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/ritikgehlot/dsa-practice/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -2427,6 +2433,7 @@
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/ritikgehlot/dsa-practice/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
