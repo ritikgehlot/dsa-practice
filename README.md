@@ -548,6 +548,7 @@
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ritikgehlot/dsa-practice/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2074-reverse-nodes-in-even-length-groups) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -1209,6 +1210,7 @@
 | [1755-closest-subsequence-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/1755-closest-subsequence-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/ritikgehlot/dsa-practice/tree/master/2014-longest-subsequence-repeated-k-times) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/ritikgehlot/dsa-practice/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2540-minimum-common-value](https://github.com/ritikgehlot/dsa-practice/tree/master/2540-minimum-common-value) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritikgehlot/dsa-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
