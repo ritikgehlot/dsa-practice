@@ -556,6 +556,7 @@
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [2326-spiral-matrix-iv](https://github.com/ritikgehlot/dsa-practice/tree/master/2326-spiral-matrix-iv) |
+| [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -727,6 +728,7 @@
 | [0486-predict-the-winner](https://github.com/ritikgehlot/dsa-practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/ritikgehlot/dsa-practice/tree/master/0509-fibonacci-number) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
+| [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/3483-unique-3-digit-even-numbers) |
 ## Binary Search
 |  |
@@ -1819,6 +1821,7 @@
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
+| [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ritikgehlot/dsa-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
@@ -2038,6 +2041,7 @@
 | [1504-count-submatrices-with-all-ones](https://github.com/ritikgehlot/dsa-practice/tree/master/1504-count-submatrices-with-all-ones) |
 | [2104-sum-of-subarray-ranges](https://github.com/ritikgehlot/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/ritikgehlot/dsa-practice/tree/master/2289-steps-to-make-array-non-decreasing) |
+| [2487-remove-nodes-from-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Combinatorics
 |  |
