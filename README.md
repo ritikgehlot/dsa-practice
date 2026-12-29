@@ -339,6 +339,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ritikgehlot/dsa-practice/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ritikgehlot/dsa-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -513,6 +514,7 @@
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ritikgehlot/dsa-practice/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/3483-unique-3-digit-even-numbers) |
 | [3488-closest-equal-element-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3488-closest-equal-element-queries) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -688,6 +690,7 @@
 | [3345-smallest-divisible-digit-product-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3360-stone-removal-game](https://github.com/ritikgehlot/dsa-practice/tree/master/3360-stone-removal-game) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/ritikgehlot/dsa-practice/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -1159,6 +1162,7 @@
 | [2685-count-the-number-of-complete-components](https://github.com/ritikgehlot/dsa-practice/tree/master/2685-count-the-number-of-complete-components) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/ritikgehlot/dsa-practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -1761,6 +1765,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ritikgehlot/dsa-practice/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ritikgehlot/dsa-practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -2493,6 +2498,7 @@
 | [1201-ugly-number-iii](https://github.com/ritikgehlot/dsa-practice/tree/master/1201-ugly-number-iii) |
 | [1250-check-if-it-is-a-good-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1250-check-if-it-is-a-good-array) |
 | [1998-gcd-sort-of-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1998-gcd-sort-of-an-array) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 ## Greatest Common Divisor
 |  |
 | ------- |
@@ -2501,6 +2507,7 @@
 | [1201-ugly-number-iii](https://github.com/ritikgehlot/dsa-practice/tree/master/1201-ugly-number-iii) |
 | [1250-check-if-it-is-a-good-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1250-check-if-it-is-a-good-array) |
 | [1998-gcd-sort-of-an-array](https://github.com/ritikgehlot/dsa-practice/tree/master/1998-gcd-sort-of-an-array) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
@@ -2845,6 +2852,7 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ritikgehlot/dsa-practice/tree/master/1201-ugly-number-iii) |
+| [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
