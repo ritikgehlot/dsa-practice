@@ -360,6 +360,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ritikgehlot/dsa-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/ritikgehlot/dsa-practice/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
@@ -526,6 +527,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ritikgehlot/dsa-practice/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/3731-find-missing-elements) |
@@ -1100,6 +1102,7 @@
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -1147,6 +1150,7 @@
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
@@ -1174,6 +1178,7 @@
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/ritikgehlot/dsa-practice/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -1209,6 +1214,7 @@
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/ritikgehlot/dsa-practice/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Two Pointers
 |  |
@@ -1913,6 +1919,7 @@
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ritikgehlot/dsa-practice/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Merge Sort
@@ -2447,6 +2454,7 @@
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/ritikgehlot/dsa-practice/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
+| [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 ## Bucket Sort
 |  |
 | ------- |
