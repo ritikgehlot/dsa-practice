@@ -362,6 +362,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ritikgehlot/dsa-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/ritikgehlot/dsa-practice/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
@@ -1057,6 +1058,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1505,6 +1507,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3524-find-x-value-of-array-i) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3665-twisted-mirror-path-count](https://github.com/ritikgehlot/dsa-practice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ritikgehlot/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -2207,6 +2210,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -2684,6 +2688,7 @@
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -2766,6 +2771,7 @@
 | [2407-longest-increasing-subsequence-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## K-D Tree
 |  |
 | ------- |
