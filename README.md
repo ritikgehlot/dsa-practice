@@ -384,6 +384,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ritikgehlot/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3828-final-element-after-subarray-deletions](https://github.com/ritikgehlot/dsa-practice/tree/master/3828-final-element-after-subarray-deletions) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/ritikgehlot/dsa-practice/tree/master/3842-toggle-light-bulbs) |
@@ -822,6 +823,7 @@
 | [3613-minimize-maximum-component-cost](https://github.com/ritikgehlot/dsa-practice/tree/master/3613-minimize-maximum-component-cost) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3934-smallest-unique-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
 |  |
@@ -855,6 +857,7 @@
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/ritikgehlot/dsa-practice/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 | [4013-count-subarrays-with-even-odd-ratio-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/4013-count-subarrays-with-even-odd-ratio-ii) |
@@ -1516,6 +1519,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ritikgehlot/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -2219,6 +2223,7 @@
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3903-smallest-stable-index-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3904-smallest-stable-index-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ritikgehlot/dsa-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -2694,6 +2699,7 @@
 | [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -2778,6 +2784,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
+| [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 ## K-D Tree
 |  |
 | ------- |
