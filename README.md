@@ -386,6 +386,7 @@
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3828-final-element-after-subarray-deletions](https://github.com/ritikgehlot/dsa-practice/tree/master/3828-final-element-after-subarray-deletions) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/ritikgehlot/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -2704,6 +2705,7 @@
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3829-design-ride-sharing-system](https://github.com/ritikgehlot/dsa-practice/tree/master/3829-design-ride-sharing-system) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -2789,6 +2791,7 @@
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## K-D Tree
 |  |
 | ------- |
