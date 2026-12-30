@@ -363,6 +363,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
+| [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/ritikgehlot/dsa-practice/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
@@ -712,6 +713,7 @@
 | [3525-find-x-value-of-array-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3525-find-x-value-of-array-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/ritikgehlot/dsa-practice/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ritikgehlot/dsa-practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/ritikgehlot/dsa-practice/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ritikgehlot/dsa-practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ritikgehlot/dsa-practice/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -1059,6 +1061,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
+| [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1805,6 +1808,7 @@
 | [3348-smallest-divisible-digit-product-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ritikgehlot/dsa-practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Backtracking
@@ -2689,6 +2693,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
+| [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -2772,6 +2777,7 @@
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
+| [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 ## K-D Tree
 |  |
 | ------- |
