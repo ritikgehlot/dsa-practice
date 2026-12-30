@@ -351,6 +351,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3524-find-x-value-of-array-i) |
@@ -524,6 +525,7 @@
 | [3488-closest-equal-element-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3488-closest-equal-element-queries) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -809,6 +811,7 @@
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/ritikgehlot/dsa-practice/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 | [3488-closest-equal-element-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3488-closest-equal-element-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3501-maximize-active-section-with-trade-ii) |
+| [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/ritikgehlot/dsa-practice/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
@@ -2370,6 +2373,7 @@
 | [2296-design-a-text-editor](https://github.com/ritikgehlot/dsa-practice/tree/master/2296-design-a-text-editor) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+| [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -2466,6 +2470,7 @@
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/ritikgehlot/dsa-practice/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
+| [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 ## Bucket Sort
 |  |
@@ -2678,6 +2683,7 @@
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ritikgehlot/dsa-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
 ## Brute-Force Search
 |  |
 | ------- |
