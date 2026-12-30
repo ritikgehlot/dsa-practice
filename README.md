@@ -541,6 +541,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3829-design-ride-sharing-system](https://github.com/ritikgehlot/dsa-practice/tree/master/3829-design-ride-sharing-system) |
 | [3842-toggle-light-bulbs](https://github.com/ritikgehlot/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
@@ -2387,6 +2388,7 @@
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3508-implement-router](https://github.com/ritikgehlot/dsa-practice/tree/master/3508-implement-router) |
+| [3829-design-ride-sharing-system](https://github.com/ritikgehlot/dsa-practice/tree/master/3829-design-ride-sharing-system) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -2462,6 +2464,7 @@
 | [2034-stock-price-fluctuation](https://github.com/ritikgehlot/dsa-practice/tree/master/2034-stock-price-fluctuation) |
 | [2102-sequentially-ordinal-rank-tracker](https://github.com/ritikgehlot/dsa-practice/tree/master/2102-sequentially-ordinal-rank-tracker) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/ritikgehlot/dsa-practice/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+| [3829-design-ride-sharing-system](https://github.com/ritikgehlot/dsa-practice/tree/master/3829-design-ride-sharing-system) |
 ## Ordered Set
 |  |
 | ------- |
@@ -2700,6 +2703,7 @@
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
+| [3829-design-ride-sharing-system](https://github.com/ritikgehlot/dsa-practice/tree/master/3829-design-ride-sharing-system) |
 ## Brute-Force Search
 |  |
 | ------- |
