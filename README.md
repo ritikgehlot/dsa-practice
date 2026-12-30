@@ -389,6 +389,7 @@
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/ritikgehlot/dsa-practice/tree/master/3842-toggle-light-bulbs) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1067,6 +1068,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1796,6 +1798,7 @@
 | [1948-delete-duplicate-folders-in-system](https://github.com/ritikgehlot/dsa-practice/tree/master/1948-delete-duplicate-folders-in-system) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3093-longest-common-suffix-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3093-longest-common-suffix-queries) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 ## Number Theory
 |  |
 | ------- |
@@ -2035,6 +2038,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ritikgehlot/dsa-practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/ritikgehlot/dsa-practice/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ritikgehlot/dsa-practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
 |  |
@@ -2226,6 +2230,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 | [3903-smallest-stable-index-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3904-smallest-stable-index-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ritikgehlot/dsa-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -2706,6 +2711,7 @@
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3829-design-ride-sharing-system](https://github.com/ritikgehlot/dsa-practice/tree/master/3829-design-ride-sharing-system) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -2792,6 +2798,7 @@
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
+| [3845-maximum-subarray-xor-with-bounded-range](https://github.com/ritikgehlot/dsa-practice/tree/master/3845-maximum-subarray-xor-with-bounded-range) |
 ## K-D Tree
 |  |
 | ------- |
