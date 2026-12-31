@@ -344,6 +344,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ritikgehlot/dsa-practice/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3378-count-connected-components-in-lcm-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3378-count-connected-components-in-lcm-graph) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1249,6 +1250,7 @@
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -1974,6 +1976,7 @@
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ritikgehlot/dsa-practice/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -2145,6 +2148,7 @@
 | [2573-find-the-string-with-lcp](https://github.com/ritikgehlot/dsa-practice/tree/master/2573-find-the-string-with-lcp) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/ritikgehlot/dsa-practice/tree/master/3665-twisted-mirror-path-count) |
@@ -2714,6 +2718,7 @@
 | [3123-find-edges-in-shortest-paths](https://github.com/ritikgehlot/dsa-practice/tree/master/3123-find-edges-in-shortest-paths) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
