@@ -333,6 +333,7 @@
 | [3093-longest-common-suffix-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3093-longest-common-suffix-queries) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/ritikgehlot/dsa-practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
@@ -1238,6 +1239,7 @@
 | [2976-minimum-cost-to-convert-string-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2977-minimum-cost-to-convert-string-ii) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -1959,6 +1961,7 @@
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ritikgehlot/dsa-practice/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
@@ -2694,6 +2697,7 @@
 | [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2977-minimum-cost-to-convert-string-ii) |
+| [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
