@@ -373,6 +373,7 @@
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ritikgehlot/dsa-practice/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/ritikgehlot/dsa-practice/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
@@ -833,6 +834,7 @@
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/ritikgehlot/dsa-practice/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
 | [3608-minimum-time-for-k-connected-components](https://github.com/ritikgehlot/dsa-practice/tree/master/3608-minimum-time-for-k-connected-components) |
 | [3613-minimize-maximum-component-cost](https://github.com/ritikgehlot/dsa-practice/tree/master/3613-minimize-maximum-component-cost) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3826-minimum-partition-score](https://github.com/ritikgehlot/dsa-practice/tree/master/3826-minimum-partition-score) |
@@ -1268,6 +1270,7 @@
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3608-minimum-time-for-k-connected-components](https://github.com/ritikgehlot/dsa-practice/tree/master/3608-minimum-time-for-k-connected-components) |
 | [3613-minimize-maximum-component-cost](https://github.com/ritikgehlot/dsa-practice/tree/master/3613-minimize-maximum-component-cost) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Two Pointers
 |  |
@@ -1548,6 +1551,7 @@
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 | [3665-twisted-mirror-path-count](https://github.com/ritikgehlot/dsa-practice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ritikgehlot/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -1992,6 +1996,7 @@
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ritikgehlot/dsa-practice/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Merge Sort
@@ -2674,6 +2679,7 @@
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -2738,6 +2744,7 @@
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ritikgehlot/dsa-practice/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
+| [3620-network-recovery-pathways](https://github.com/ritikgehlot/dsa-practice/tree/master/3620-network-recovery-pathways) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
