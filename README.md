@@ -822,6 +822,7 @@
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ritikgehlot/dsa-practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/ritikgehlot/dsa-practice/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 | [3488-closest-equal-element-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3488-closest-equal-element-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -1131,6 +1132,7 @@
 | [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/ritikgehlot/dsa-practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -1180,6 +1182,7 @@
 | [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/ritikgehlot/dsa-practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
+| [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
@@ -1253,6 +1256,7 @@
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3377-digit-operations-to-make-two-integers-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3377-digit-operations-to-make-two-integers-equal) |
+| [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -2724,6 +2728,7 @@
 | [3341-find-minimum-time-to-reach-last-room-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3377-digit-operations-to-make-two-integers-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3377-digit-operations-to-make-two-integers-equal) |
+| [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
