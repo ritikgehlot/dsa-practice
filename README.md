@@ -1230,6 +1230,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/ritikgehlot/dsa-practice/tree/master/2685-count-the-number-of-complete-components) |
+| [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
@@ -1682,6 +1683,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2928-distribute-candies-among-children-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2928-distribute-candies-among-children-i) |
 | [2929-distribute-candies-among-children-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2929-distribute-candies-among-children-ii) |
+| [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ritikgehlot/dsa-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/3483-unique-3-digit-even-numbers) |
@@ -1948,6 +1950,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/ritikgehlot/dsa-practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2424-longest-uploaded-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/2424-longest-uploaded-prefix) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
+| [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ritikgehlot/dsa-practice/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
@@ -2029,6 +2032,7 @@
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ritikgehlot/dsa-practice/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2749-minimum-operations-to-make-the-integer-zero](https://github.com/ritikgehlot/dsa-practice/tree/master/2749-minimum-operations-to-make-the-integer-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ritikgehlot/dsa-practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ritikgehlot/dsa-practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -2679,6 +2683,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/ritikgehlot/dsa-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
