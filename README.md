@@ -338,6 +338,7 @@
 | [3161-block-placement-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3161-block-placement-queries) |
 | [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/ritikgehlot/dsa-practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 | [3251-find-the-count-of-monotonic-pairs-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3251-find-the-count-of-monotonic-pairs-ii) |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ritikgehlot/dsa-practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ritikgehlot/dsa-practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -1174,6 +1175,7 @@
 | [2685-count-the-number-of-complete-components](https://github.com/ritikgehlot/dsa-practice/tree/master/2685-count-the-number-of-complete-components) |
 | [3123-find-edges-in-shortest-paths](https://github.com/ritikgehlot/dsa-practice/tree/master/3123-find-edges-in-shortest-paths) |
 | [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/ritikgehlot/dsa-practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -1243,6 +1245,7 @@
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3123-find-edges-in-shortest-paths](https://github.com/ritikgehlot/dsa-practice/tree/master/3123-find-edges-in-shortest-paths) |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritikgehlot/dsa-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -1967,6 +1970,7 @@
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3123-find-edges-in-shortest-paths](https://github.com/ritikgehlot/dsa-practice/tree/master/3123-find-edges-in-shortest-paths) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/ritikgehlot/dsa-practice/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -2136,6 +2140,7 @@
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/ritikgehlot/dsa-practice/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [2573-find-the-string-with-lcp](https://github.com/ritikgehlot/dsa-practice/tree/master/2573-find-the-string-with-lcp) |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ritikgehlot/dsa-practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ritikgehlot/dsa-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/ritikgehlot/dsa-practice/tree/master/3665-twisted-mirror-path-count) |
@@ -2703,6 +2708,7 @@
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/2977-minimum-cost-to-convert-string-ii) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/ritikgehlot/dsa-practice/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3123-find-edges-in-shortest-paths](https://github.com/ritikgehlot/dsa-practice/tree/master/3123-find-edges-in-shortest-paths) |
+| [3286-find-a-safe-walk-through-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
