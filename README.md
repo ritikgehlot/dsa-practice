@@ -324,6 +324,7 @@
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/ritikgehlot/dsa-practice/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [2945-find-maximum-non-decreasing-array-length](https://github.com/ritikgehlot/dsa-practice/tree/master/2945-find-maximum-non-decreasing-array-length) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ritikgehlot/dsa-practice/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ritikgehlot/dsa-practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -1003,6 +1004,7 @@
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ritikgehlot/dsa-practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ritikgehlot/dsa-practice/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/ritikgehlot/dsa-practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/ritikgehlot/dsa-practice/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -1231,6 +1233,7 @@
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ritikgehlot/dsa-practice/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/ritikgehlot/dsa-practice/tree/master/2685-count-the-number-of-complete-components) |
 | [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
 | [3310-remove-methods-from-project](https://github.com/ritikgehlot/dsa-practice/tree/master/3310-remove-methods-from-project) |
 | [3493-properties-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3493-properties-graph) |
@@ -2684,6 +2687,7 @@
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/ritikgehlot/dsa-practice/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ritikgehlot/dsa-practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2959-number-of-possible-sets-of-closing-branches](https://github.com/ritikgehlot/dsa-practice/tree/master/2959-number-of-possible-sets-of-closing-branches) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/ritikgehlot/dsa-practice/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
