@@ -1264,6 +1264,7 @@
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ritikgehlot/dsa-practice/tree/master/3594-minimum-time-to-transport-all-individuals) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/ritikgehlot/dsa-practice/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
+| [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3608-minimum-time-for-k-connected-components](https://github.com/ritikgehlot/dsa-practice/tree/master/3608-minimum-time-for-k-connected-components) |
 | [3613-minimize-maximum-component-cost](https://github.com/ritikgehlot/dsa-practice/tree/master/3613-minimize-maximum-component-cost) |
@@ -1989,6 +1990,7 @@
 | [3377-digit-operations-to-make-two-integers-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3377-digit-operations-to-make-two-integers-equal) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ritikgehlot/dsa-practice/tree/master/3594-minimum-time-to-transport-all-individuals) |
+| [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3607-power-grid-maintenance](https://github.com/ritikgehlot/dsa-practice/tree/master/3607-power-grid-maintenance) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -2735,6 +2737,7 @@
 | [3377-digit-operations-to-make-two-integers-equal](https://github.com/ritikgehlot/dsa-practice/tree/master/3377-digit-operations-to-make-two-integers-equal) |
 | [3419-minimize-the-maximum-edge-weight-of-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3419-minimize-the-maximum-edge-weight-of-graph) |
 | [3594-minimum-time-to-transport-all-individuals](https://github.com/ritikgehlot/dsa-practice/tree/master/3594-minimum-time-to-transport-all-individuals) |
+| [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/ritikgehlot/dsa-practice/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ritikgehlot/dsa-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Kosaraju's Algorithm
 |  |
