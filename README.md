@@ -785,6 +785,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ritikgehlot/dsa-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/ritikgehlot/dsa-practice/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/ritikgehlot/dsa-practice/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ritikgehlot/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/ritikgehlot/dsa-practice/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/ritikgehlot/dsa-practice/tree/master/0327-count-of-range-sum) |
@@ -3014,6 +3015,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ritikgehlot/dsa-practice/tree/master/0278-first-bad-version) |
 | [0843-guess-the-word](https://github.com/ritikgehlot/dsa-practice/tree/master/0843-guess-the-word) |
 ## Treap
 |  |
