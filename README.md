@@ -124,6 +124,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ritikgehlot/dsa-practice/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0638-shopping-offers](https://github.com/ritikgehlot/dsa-practice/tree/master/0638-shopping-offers) |
+| [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/ritikgehlot/dsa-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/ritikgehlot/dsa-practice/tree/master/0658-find-k-closest-elements) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
@@ -588,6 +589,7 @@
 | [0432-all-oone-data-structure](https://github.com/ritikgehlot/dsa-practice/tree/master/0432-all-oone-data-structure) |
 | [0445-add-two-numbers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/0445-add-two-numbers-ii) |
 | [0460-lfu-cache](https://github.com/ritikgehlot/dsa-practice/tree/master/0460-lfu-cache) |
+| [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ritikgehlot/dsa-practice/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2074-reverse-nodes-in-even-length-groups) |
@@ -2443,6 +2445,7 @@
 | [0355-design-twitter](https://github.com/ritikgehlot/dsa-practice/tree/master/0355-design-twitter) |
 | [0432-all-oone-data-structure](https://github.com/ritikgehlot/dsa-practice/tree/master/0432-all-oone-data-structure) |
 | [0460-lfu-cache](https://github.com/ritikgehlot/dsa-practice/tree/master/0460-lfu-cache) |
+| [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
 | [1348-tweet-counts-per-frequency](https://github.com/ritikgehlot/dsa-practice/tree/master/1348-tweet-counts-per-frequency) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ritikgehlot/dsa-practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -2778,6 +2781,7 @@
 ## Queue
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
 | [0918-maximum-sum-circular-subarray](https://github.com/ritikgehlot/dsa-practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/ritikgehlot/dsa-practice/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
