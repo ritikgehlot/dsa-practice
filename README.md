@@ -130,6 +130,7 @@
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/ritikgehlot/dsa-practice/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/ritikgehlot/dsa-practice/tree/master/0691-stickers-to-spell-word) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [0740-delete-and-earn](https://github.com/ritikgehlot/dsa-practice/tree/master/0740-delete-and-earn) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0782-transform-to-chessboard](https://github.com/ritikgehlot/dsa-practice/tree/master/0782-transform-to-chessboard) |
@@ -465,6 +466,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/ritikgehlot/dsa-practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ritikgehlot/dsa-practice/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0691-stickers-to-spell-word](https://github.com/ritikgehlot/dsa-practice/tree/master/0691-stickers-to-spell-word) |
+| [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [0740-delete-and-earn](https://github.com/ritikgehlot/dsa-practice/tree/master/0740-delete-and-earn) |
 | [0767-reorganize-string](https://github.com/ritikgehlot/dsa-practice/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/ritikgehlot/dsa-practice/tree/master/0792-number-of-matching-subsequences) |
@@ -590,6 +592,7 @@
 | [0445-add-two-numbers-ii](https://github.com/ritikgehlot/dsa-practice/tree/master/0445-add-two-numbers-ii) |
 | [0460-lfu-cache](https://github.com/ritikgehlot/dsa-practice/tree/master/0460-lfu-cache) |
 | [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ritikgehlot/dsa-practice/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2074-reverse-nodes-in-even-length-groups) |
@@ -2446,6 +2449,7 @@
 | [0432-all-oone-data-structure](https://github.com/ritikgehlot/dsa-practice/tree/master/0432-all-oone-data-structure) |
 | [0460-lfu-cache](https://github.com/ritikgehlot/dsa-practice/tree/master/0460-lfu-cache) |
 | [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [1348-tweet-counts-per-frequency](https://github.com/ritikgehlot/dsa-practice/tree/master/1348-tweet-counts-per-frequency) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ritikgehlot/dsa-practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -2496,6 +2500,7 @@
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/ritikgehlot/dsa-practice/tree/master/0187-repeated-dna-sequences) |
 | [0336-palindrome-pairs](https://github.com/ritikgehlot/dsa-practice/tree/master/0336-palindrome-pairs) |
+| [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [1044-longest-duplicate-substring](https://github.com/ritikgehlot/dsa-practice/tree/master/1044-longest-duplicate-substring) |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/ritikgehlot/dsa-practice/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/ritikgehlot/dsa-practice/tree/master/1948-delete-duplicate-folders-in-system) |
