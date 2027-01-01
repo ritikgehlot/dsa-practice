@@ -712,6 +712,7 @@
 | [2400-number-of-ways-to-reach-a-position-after-exactly-k-steps](https://github.com/ritikgehlot/dsa-practice/tree/master/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps) |
 | [2409-count-days-spent-together](https://github.com/ritikgehlot/dsa-practice/tree/master/2409-count-days-spent-together) |
 | [2514-count-anagrams](https://github.com/ritikgehlot/dsa-practice/tree/master/2514-count-anagrams) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/ritikgehlot/dsa-practice/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2572-count-the-number-of-square-free-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2572-count-the-number-of-square-free-subsets) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/ritikgehlot/dsa-practice/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2745-construct-the-longest-new-string](https://github.com/ritikgehlot/dsa-practice/tree/master/2745-construct-the-longest-new-string) |
