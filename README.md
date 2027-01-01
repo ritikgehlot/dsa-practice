@@ -596,6 +596,7 @@
 | [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ritikgehlot/dsa-practice/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/0707-design-linked-list) |
 | [1670-design-front-middle-back-queue](https://github.com/ritikgehlot/dsa-practice/tree/master/1670-design-front-middle-back-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ritikgehlot/dsa-practice/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/ritikgehlot/dsa-practice/tree/master/2074-reverse-nodes-in-even-length-groups) |
@@ -2454,6 +2455,7 @@
 | [0641-design-circular-deque](https://github.com/ritikgehlot/dsa-practice/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/ritikgehlot/dsa-practice/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ritikgehlot/dsa-practice/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/ritikgehlot/dsa-practice/tree/master/0707-design-linked-list) |
 | [1348-tweet-counts-per-frequency](https://github.com/ritikgehlot/dsa-practice/tree/master/1348-tweet-counts-per-frequency) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ritikgehlot/dsa-practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ritikgehlot/dsa-practice/tree/master/1357-apply-discount-every-n-orders) |
